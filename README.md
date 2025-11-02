@@ -1,5 +1,3 @@
-HEAD
-"This is the description of my repo"
-"Modification in main branch"
-"Objective: Practice branching and merge conflicts"
-Modification in feature-greeting branch.
+# Branching, Making Changes, and Resolving Merge Conflicts
+Modification in main branch.
+Modification in fature-greeting branch.
